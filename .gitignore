@@ -1,0 +1,123 @@
+# ============================================================
+# CS-671 Group 16 — SwinMM Deep Learning Project .gitignore
+# ============================================================
+
+# ─── macOS ───────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ─── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# ─── Virtual environments ─────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# ─── Distribution / packaging ─────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+develop-eggs/
+downloads/
+lib/
+lib64/
+parts/
+sdist/
+var/
+.installed.cfg
+
+# ─── Jupyter / IPython ────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Large model checkpoints & weights ───────────────────────
+# (Share via Google Drive or Hugging Face Hub instead)
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.bin
+pretrained_models/*
+!pretrained_models/__init__.py
+
+# ─── Training runs & logs ─────────────────────────────────────
+runs/
+outputs/
+*.log
+nohup*.log
+training_log.txt
+
+# ─── Datasets (too large for Git) ────────────────────────────
+# Add datasets to your local machine, not the repo
+**/dataset/
+**/datasets/
+
+# ─── WandB ────────────────────────────────────────────────────
+wandb/
+
+# ─── TensorBoard ──────────────────────────────────────────────
+events.out.tfevents.*
+tb_logs/
+
+# ─── IDE & editors ────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.ropeproject
+.spyderproject
+
+# ─── Testing & coverage ───────────────────────────────────────
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+.hypothesis/
+pytest_cache/
+
+# ─── Redis & temp files ───────────────────────────────────────
+*.rdb
+dump.rdb
+lsync*
+
+# ─── Compiled / misc ──────────────────────────────────────────
+*.manifest
+*.spec
+*.mo
+*.pot
+pip-log.txt
+pip-delete-this-directory.txt
+*.orig
+
+# ─── Deprecated / scratch ─────────────────────────────────────
+deprecated/
+checkpoint/
+checkpoints/
+exp/
+dev/
+
+# ─── Claude AI files ──────────────────────────────────────────
+.claude/
