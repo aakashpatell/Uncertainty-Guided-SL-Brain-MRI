@@ -59,6 +59,12 @@ var/
 pretrained_models/*
 !pretrained_models/__init__.py
 
+# ─── mmFormer specific ────────────────────────────────────────
+mmFormer/checkpoints/
+mmFormer/logs/tensorboard/
+nohup.out
+output.log
+
 # ─── Training runs & logs ─────────────────────────────────────
 runs/
 outputs/
